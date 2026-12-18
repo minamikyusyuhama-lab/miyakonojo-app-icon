@@ -1,0 +1,1 @@
+# miyakonojo-app-icon
